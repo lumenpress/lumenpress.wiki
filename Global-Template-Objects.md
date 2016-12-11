@@ -1,5 +1,3 @@
-# Global Template Objects
-
 ## `wp`
 
 All defined functions can be accessed with the `wp` object, and the prefixes for the` wp_`, `wp_get_` functions can be omitted.
